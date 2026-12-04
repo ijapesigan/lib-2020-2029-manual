@@ -1,7 +1,7 @@
 lib-2020-2029-manual
 ================
 Ivan Jacob Agaloos Pesigan
-2026-11-14
+2026-12-04 04:05:43
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -131,6 +131,14 @@ Carlo for regression effect sizes*.
 Pesigan, I. J. A. (2026b). *<span class="nocase">betaNB</span>:
 Bootstrap for regression effect sizes*.
 <https://CRAN.R-project.org/package=betaNB>
+
+</div>
+
+<div id="ref-Pesigan-2026c" class="csl-entry">
+
+Pesigan, I. J. A. (2026c).
+*<span class="nocase">manEmotionMultipleTimescales</span>: Analysis
+scripts and supporting materials*. OSF. <https://osf.io/scj4m>
 
 </div>
 
