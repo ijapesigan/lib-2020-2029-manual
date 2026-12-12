@@ -1,7 +1,7 @@
 lib-2020-2029-manual
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-08 20:11:32
+2026-12-12 16:23:30
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -118,9 +118,18 @@ thesis\]. University of Macau.
 
 </div>
 
+<div id="ref-Pesigan-2026e" class="csl-entry">
+
+Pesigan, I. J. A. (2026a). *<span class="nocase">approxCTVAR</span>:
+Approximate transformations between continuous-time and discrete-time
+vector autoregressive models*.
+<https://github.com/jeksterslab/approxCTVAR>
+
+</div>
+
 <div id="ref-Pesigan-2026a" class="csl-entry">
 
-Pesigan, I. J. A. (2026a). *<span class="nocase">betaMC</span>: Monte
+Pesigan, I. J. A. (2026b). *<span class="nocase">betaMC</span>: Monte
 Carlo for regression effect sizes*.
 <https://CRAN.R-project.org/package=betaMC>
 
@@ -128,7 +137,7 @@ Carlo for regression effect sizes*.
 
 <div id="ref-Pesigan-2026b" class="csl-entry">
 
-Pesigan, I. J. A. (2026b). *<span class="nocase">betaNB</span>:
+Pesigan, I. J. A. (2026c). *<span class="nocase">betaNB</span>:
 Bootstrap for regression effect sizes*.
 <https://CRAN.R-project.org/package=betaNB>
 
@@ -136,9 +145,17 @@ Bootstrap for regression effect sizes*.
 
 <div id="ref-Pesigan-2026c" class="csl-entry">
 
-Pesigan, I. J. A. (2026c).
+Pesigan, I. J. A. (2026d).
 *<span class="nocase">manEmotionMultipleTimescales</span>: Analysis
 scripts and supporting materials*. OSF. <https://osf.io/scj4m>
+
+</div>
+
+<div id="ref-Pesigan-2026d" class="csl-entry">
+
+Pesigan, I. J. A. (2026e). *<span class="nocase">simStateSpace</span>:
+Simulate data from state space models*.
+<https://CRAN.R-project.org/package=simStateSpace>
 
 </div>
 
