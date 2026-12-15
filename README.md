@@ -1,7 +1,7 @@
 lib-2020-2029-manual
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:42:59
+2026-12-15 20:07:27
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -58,6 +58,14 @@ structural equation models* \[Technical report\].
 Asparouhov, T., & Muthén, B. O. (2024b). *Practical aspects of dynamic
 structural equation models* \[Technical report\].
 <https://www.statmodel.com/download/PDSEM.pdf>
+
+</div>
+
+<div id="ref-Converse-2022" class="csl-entry">
+
+Converse, G. (2022). *ML2Pvae: Variational autoencoder models for IRT
+parameter estimation* (Version 1.0.0.1).
+<https://CRAN.R-project.org/package=ML2Pvae>
 
 </div>
 
